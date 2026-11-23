@@ -1,0 +1,1 @@
+Offline spoken instructions: welcome.wav, find-number.wav, number-matching.wav, listen-and-choose.wav, number-hunt.wav, number-challenge.wav, and results.wav. Each prompt also needs short visible instructions for accessibility and classroom noise.

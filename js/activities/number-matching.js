@@ -1,0 +1,1 @@
+(function(g){'use strict';g.NQActivities=g.NQActivities||{};g.NQActivities.numberMatching={id:'number-matching',title:'Number Matching',total:10,instruction:'instructions/number-matching',makeRound(){return {type:'matching',prompt:'Turn over two cards. Find a matching pair!'};}};})(window);

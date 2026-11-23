@@ -1,0 +1,1 @@
+Illustrated quantity objects: apple.svg, ball.svg, block.svg, fish.svg, flower.svg, and star.svg. These can support counting illustrations and playful activity decoration. Keep the learning target focused on numeral recognition.

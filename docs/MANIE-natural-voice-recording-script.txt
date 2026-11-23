@@ -1,0 +1,34 @@
+MANIE — NATURAL VOICE RECORDING SCRIPT
+
+Recording style: warm, lively, clear, expressive adult narrator; friendly teacher speaking to young learners; natural pauses; smiling tone without overacting; medium-slow pace; avoid robotic cadence. Record in a quiet room. Save each as WAV with the existing filename to replace the current synthetic voice file. Keep all file paths unchanged.
+
+WELCOME (instructions/welcome.wav)
+Hello, number explorers! Welcome to MANIE — Mastering Activities for Numeral Identification through Engaging Educational Games! Here, we’ll have fun learning to recognize numbers one to ten. Let’s learn, play, and identify together! Are you ready? Let’s begin!
+
+FIND NUMBER (instructions/find-number.wav)
+Look closely at the big number. Can you find the same number?
+
+NUMBER MATCHING (instructions/number-matching.wav)
+Turn over two cards and find the matching pair. Let’s see if they match!
+
+LISTEN AND CHOOSE (instructions/listen-and-choose.wav)
+Listen carefully. Which number did you hear? Choose the right answer!
+
+NUMBER HUNT (instructions/number-hunt.wav)
+Let’s go on a number hunt! Can you find the number I say?
+
+NUMBER CHALLENGE (instructions/number-challenge.wav)
+Are you ready for a number challenge? Try your best and earn a star for every correct answer!
+
+RESULTS (instructions/results.wav)
+You finished the activity! Great work, number explorer! You did your best!
+
+FEEDBACK CLIPS
+Great job! (feedback/great-job.wav)
+Excellent! (feedback/excellent.wav)
+Well done! (feedback/well-done.wav)
+Good try! Let’s try again. (feedback/try-again.wav)
+You did it! You’re a number star! (feedback/you-did-it.wav)
+
+NUMBER PRONUNCIATIONS
+Record each numeral separately, spoken clearly and naturally, with filename number-1.wav through number-10.wav (one, two, three, four, five, six, seven, eight, nine, ten).

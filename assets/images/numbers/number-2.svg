@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 360" role="img" aria-label="Number 2">
+    <defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#f3f8ff"/></linearGradient><filter id="s"><feDropShadow dx="0" dy="9" stdDeviation="7" flood-color="#16324f" flood-opacity=".18"/></filter></defs>
+    <rect x="10" y="10" width="280" height="340" rx="38" fill="url(#bg)" stroke="#ff9f43" stroke-width="12" filter="url(#s)"/>
+    <circle cx="150" cy="180" r="106" fill="#ff9f43" opacity=".14"/>
+    <text x="150" y="250" text-anchor="middle" font-family="Arial, sans-serif" font-size="220" font-weight="900" fill="#ff9f43" stroke="#fff" stroke-width="5" paint-order="stroke">2</text>
+    <path d="M60 65 Q150 35 240 65" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" opacity=".9"/>
+    </svg>

@@ -1,0 +1,1 @@
+(function(g){'use strict';g.NQActivities=g.NQActivities||{};g.NQActivities.findNumber={id:'find-number',title:'Find the Number',total:5,instruction:'instructions/find-number',makeRound(){const n=NQRandom.int(1,10);return {type:'choice',prompt:'Find this number!',target:n,choices:NQRandom.choices(n,3),answer:n};}};})(window);

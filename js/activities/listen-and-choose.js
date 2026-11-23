@@ -1,0 +1,1 @@
+(function(g){'use strict';g.NQActivities=g.NQActivities||{};g.NQActivities.listenAndChoose={id:'listen-and-choose',title:'Listen and Choose',total:5,instruction:'instructions/listen-and-choose',makeRound(){const n=NQRandom.int(1,10);return {type:'listen',prompt:'Listen carefully. Which number did you hear?',target:n,choices:NQRandom.choices(n,3),answer:n};}};})(window);

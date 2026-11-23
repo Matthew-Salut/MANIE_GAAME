@@ -1,0 +1,87 @@
+{
+  "project": "MANIE",
+  "asset_pack_version": "1.0.0",
+  "offline_ready": true,
+  "mascot": "images/mascots/lion-guide.png",
+  "backgrounds": [
+    "images/backgrounds/adventure-landscape.svg",
+    "images/backgrounds/gameplay-sky.svg"
+  ],
+  "numbers": [
+    "images/numbers/number-1.svg",
+    "images/numbers/number-2.svg",
+    "images/numbers/number-3.svg",
+    "images/numbers/number-4.svg",
+    "images/numbers/number-5.svg",
+    "images/numbers/number-6.svg",
+    "images/numbers/number-7.svg",
+    "images/numbers/number-8.svg",
+    "images/numbers/number-9.svg",
+    "images/numbers/number-10.svg"
+  ],
+  "objects": [
+    "images/objects/apple.svg",
+    "images/objects/ball.svg",
+    "images/objects/block.svg",
+    "images/objects/fish.svg",
+    "images/objects/flower.svg",
+    "images/objects/star.svg"
+  ],
+  "icons": [
+    "images/ui/star.svg",
+    "images/ui/trophy.svg",
+    "images/ui/speaker.svg",
+    "images/ui/replay.svg",
+    "images/ui/home.svg",
+    "images/ui/check.svg",
+    "images/ui/play.svg",
+    "images/ui/volume-off.svg",
+    "images/ui/back.svg",
+    "images/ui/info.svg"
+  ],
+  "numbers_audio": [
+    "audio/numbers/number-1.wav",
+    "audio/numbers/number-2.wav",
+    "audio/numbers/number-3.wav",
+    "audio/numbers/number-4.wav",
+    "audio/numbers/number-5.wav",
+    "audio/numbers/number-6.wav",
+    "audio/numbers/number-7.wav",
+    "audio/numbers/number-8.wav",
+    "audio/numbers/number-9.wav",
+    "audio/numbers/number-10.wav"
+  ],
+  "sfx": [
+    "audio/sfx/click.wav",
+    "audio/sfx/correct.wav",
+    "audio/sfx/incorrect.wav",
+    "audio/sfx/card-flip.wav",
+    "audio/sfx/star-collect.wav",
+    "audio/sfx/level-complete.wav"
+  ],
+  "voice_prompts": [
+    "audio/voice/feedback/great-job.wav",
+    "audio/voice/feedback/excellent.wav",
+    "audio/voice/feedback/well-done.wav",
+    "audio/voice/feedback/try-again.wav",
+    "audio/voice/feedback/you-did-it.wav",
+    "audio/voice/instructions/welcome.wav",
+    "audio/voice/instructions/find-number.wav",
+    "audio/voice/instructions/number-matching.wav",
+    "audio/voice/instructions/listen-and-choose.wav",
+    "audio/voice/instructions/number-hunt.wav",
+    "audio/voice/instructions/number-challenge.wav",
+    "audio/voice/instructions/results.wav"
+  ],
+  "audio_notes": "WAV speech files were generated locally with eSpeak. Voice is synthetic, not a human voice actor.",
+  "version": "2.0",
+  "addedAssets": [
+    "assets/audio/music/quest-theme-v2.wav"
+  ],
+  "fonts": [
+    "fonts/ComicNeue-Regular.otf",
+    "fonts/ComicNeue-Bold.otf",
+    "fonts/ComicNeue-Italic.otf",
+    "fonts/ComicNeue-BoldItalic.otf"
+  ]
+}

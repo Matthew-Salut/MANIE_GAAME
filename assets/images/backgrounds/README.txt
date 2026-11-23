@@ -1,0 +1,1 @@
+Background artwork for the welcome/menu and gameplay screens. Use adventure-landscape.svg for the main adventure theme and gameplay-sky.svg for quieter question screens. SVG files are editable, lightweight, and work offline.
