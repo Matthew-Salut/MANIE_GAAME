@@ -1,0 +1,45 @@
+
+{
+  "name": "manie",
+  "version": "1.0.0",
+  "description": "MANIE - Offline Numeral Identification Games for Kindergarten",
+  "main": "main.js",
+  "author": "MANIE",
+  "license": "ISC",
+  "type": "commonjs",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win nsis"
+  },
+  "devDependencies": {
+    "electron": "^45.5.0",
+    "electron-builder": "^26.18.0"
+  },
+  "build": {
+  "appId": "com.manie.numerogame",
+  "productName": "MANIE",
+  "electronDist": "node_modules/electron/dist",
+  "directories": {
+      "output": "release"
+    },
+    "files": [
+      "**/*",
+      "!release/**/*",
+      "!dist/**/*",
+      "!.git/**/*",
+      "!docs/**/*"
+    ],
+    "win": {
+      "target": "nsis",
+      "artifactName": "MANIE Setup.exe"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "MANIE"
+    }
+  }
+}
